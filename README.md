@@ -1,9 +1,6 @@
 # Lupin
 
-Lupin is a Minecraft Forge mod that adds utilities and features that are
-not available in vanilla Minecraft. It includes modules such as Speed,
-which increases movement speed, Visuals, which displays entity health,
-and Twerk, which makes the player shake.
+Lupin is a Minecraft Forge mod that adds a range of features and utilities beyond what’s available in vanilla Minecraft. It includes modules like Speed, which boosts movement speed, Visuals, which offers features such as displaying entity health and seeing entities through walls, and Twerk, which makes your character shake.
 
 ## Installation
 
