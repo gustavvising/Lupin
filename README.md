@@ -53,3 +53,7 @@ build/libs/Lupin.jar
 <br>
 
 ![Main Menu](images/main_menu.png)
+
+## License
+
+![License: LGPL v3](https://www.gnu.org/graphics/lgplv3-with-text-154x68.png)
