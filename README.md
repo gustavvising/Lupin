@@ -57,3 +57,5 @@ build/libs/Lupin.jar
 ## License
 
 ![License: LGPL v3](https://www.gnu.org/graphics/lgplv3-with-text-154x68.png)
+
+Copyright (C) 2026 Gustav Vising
