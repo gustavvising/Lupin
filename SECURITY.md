@@ -2,9 +2,7 @@
 
 ## Supported Versions
 
-| Version          | Supported          |
-| ---------------- | ------------------ |
-| v1.2.x-mc1.15.2  | :white_check_mark: |
+Only the latest release is supported.
 
 ## Reporting a Vulnerability
 
